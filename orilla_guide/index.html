@@ -1193,7 +1193,69 @@
         </figure>
       `,
           },
+          {
+            id: "license",
+            title: "License management",
+            kind: "page",
+            lede: "The License section allows users to monitor device usage, track license validity, request license extensions or device capacity upgrades, and activate a renewed license.",
+            content: `
+            <h2 id="the-license-management-panel">The License Management panel</h2>
+            <p>Navigate to the License section to view:</p>
+            <ul>
+              <li><strong>Devices Used:</strong> Displays the number of onboarded devices against the licensed device limit.</li>
+              <li><strong>License Expiry:</strong> Shows the current license expiry date and status.</li>
+              <li><strong>Installation ID:</strong> Displays the unique installation ID, which can be copied when required.</li>
+              <li><strong>Devices:</strong> Lists onboarded devices with their fingerprints and license status (Active/Retired).</li>
+            </ul>
+            <figure class="figure">
+              <img decoding="async" data-full-height="1636" data-full-width="3834" data-full-src="images/optimized/license_management.webp" src="images/optimized/license_management.preview.webp" width="1600" height="683" alt="License Management panel" loading="lazy" />
+              <figcaption><span class="label">Fig 2.1</span>License Management</figcaption>
+            </figure>
+            <h3 id="the-access-management-panel">Generate a License Request</h3>
+            <p>To renew or upgrade your license:</p>
+            <ol class="steps">
+              <li>Click Generate License Request..</li>
+              <li>Select the request type:  
+                <ul>
+                  <li><strong>Extend License Expiry:</strong> To renew the license for an additional duration.</li>
+                  <li><strong>Increase Device Limit:</strong> To increase the permitted device capacity.</li>
+                </ul>
+              </li>
+              <li>For license extension, select the required duration (6, 12, or 24 months).</li>
+              <li>Click <strong>Generate JSON</strong> to generate the license request file.</li>
+              <li>Review the generated JSON and use <strong>Copy</strong> or <strong>Download .json</strong> to save it.</li>
+              </ol>
+              <figure class="figure">
+                <img decoding="async" data-full-height="1636" data-full-width="3834" data-full-src="images/optimized/generate_license_request_1.webp" src="images/optimized/generate_license_request_1.preview.webp" width="1600" height="683" alt="Generate License Request" loading="lazy" />
+                <figcaption><span class="label">Fig 2.1</span> Generate License Request Step 1</figcaption>
+              </figure>
+              <figure class="figure">
+                <img decoding="async" data-full-height="1636" data-full-width="3834" data-full-src="images/optimized/generate_license_request_2.webp" src="images/optimized/generate_license_request_2.preview.webp" width="1600" height="683" alt="Generate License Request" loading="lazy" />
+                <figcaption><span class="label">Fig 2.2</span> Generate License Request Step 2</figcaption>
+              </figure>
+              <h3 id="activate-the-license">Submit and Activate the License</h3>
+              <ol  class="steps">
+                <li>Share the copied JSON or downloaded request file with the Orilla administrator.</li>
+                <li>The administrator will generate and provide the corresponding license key based on the request.</li>
+                <li>Navigate to the License section and click <strong>Upload License Key</strong>.</li>
+                <li>Upload the license key to activate the renewed or upgraded license.</li>
+              </ol>
+              <div class="callout note">
+                <div class="cl-icon">ℹ</div>
+                <div class="cl-body"><div class="cl-title">Note</div>
+                <p>When the license expires, a warning message is displayed at the top of the platform.</p>
+                <ul>
+                  <li>Existing onboarded devices and ongoing operations remain visible.</li>
+                  <li>Users cannot create or initiate new Edge Actions while the license is expired.</li>
+                  <li>Existing device information and operation records remain accessible.</li>
+                </ul>
+                <p>Renew or extend the license and upload the new license key to restore the ability to create and execute new Edge Actions.</p>
+                </div>
+              </div>
 
+
+      `,
+          },
           {
             id: "access-management",
             title: "Access management",
@@ -1843,6 +1905,34 @@ this screen</li>
             <img decoding="async" data-full-height="1618" data-full-width="3840" data-full-src="images/optimized/image-catalog-installed-page-devices.webp" src="images/optimized/image-catalog-installed-page-devices.preview.webp" width="1600" height="674" alt="Devices associated with the selected installed image" loading="lazy" />
             <figcaption><span class="label">Fig 5.5</span>Devices associated with the selected installed image</figcaption>
         </figure>
+        <h3 id="configure-container">Configure Container</h3>
+        <p>The <strong>Configure Container</strong> option allows users to modify the network configuration of an installed container on an edge device.</p>
+        <p>To access it, navigate to <strong>Image Catalog</strong> → <strong>Installed</strong>, click the three-dot (⋯) menu under the Action column for the required container, and select <strong>Configure Container</strong>.</p>
+        <figure class="figure">
+            <img decoding="async" data-full-height="1696" data-full-width="3836" data-full-src="images/optimized/image-catalog-configure-container.webp" src="images/optimized/image-catalog-configure-container.preview.webp" width="1600" height="707" alt="Configure Container" loading="lazy" />
+            <figcaption><span class="label">Fig 5.6</span>Configure Container</figcaption>
+        </figure>
+
+        <h3 id="networking-configuration">Networking Configuration</h3>
+        <p>The Networking section allows users to configure the container's network interface and published ports.</p>
+        <ul>
+          <li>NIC Name: Select the network interface available on the device.</li>
+          <li>Resolved NIC: Add the resolved network.</li>
+          <li>Published Ports: Add, modify, or remove port mappings by specifying:</li>
+          <ul>
+            <li>Bind address</li>
+            <li>Host port</li>
+            <li>Container port</li>
+            <li>Protocol (TCP/UDP)</li>
+          </ul>
+        </ul>
+         <figure class="figure">
+            <img decoding="async" data-full-height="1618" data-full-width="3840" data-full-src="images/optimized/image-catalog-networking-configuration.webp" src="images/optimized/image-catalog-networking-configuration.preview.webp" width="1600" height="674" alt="Networking configuration" loading="lazy" />
+            <figcaption><span class="label">Fig 5.5</span>Networking configuration</figcaption>
+        </figure>
+
+        <p>The <strong>Storage</strong>, <strong>Environment Variables</strong>, <strong>Resources and Devices</strong>, <strong>Health Check and Logging</strong>, and <strong>Security</strong> sections provide options to manage volume mounts, container variables, resource allocation, device access, health monitoring, logging, and security settings.</p>
+        <p>Click <strong>Apply Changes</strong> to execute the changes as a tracked job.</p>
       `,
           },
 
@@ -2148,11 +2238,13 @@ this screen</li>
         // Feature blocks are independent; do not nest their comment markers.
         function applyFeatureFlags() {
           const features = window.GUIDE_FEATURES || {};
-          const featureBlock = /<!--\s*feature:([a-z][a-z0-9-]*)\s*-->([\s\S]*?)<!--\s*\/feature:\1\s*-->/g;
+          const featureBlock =
+            /<!--\s*feature:([a-z][a-z0-9-]*)\s*-->([\s\S]*?)<!--\s*\/feature:\1\s*-->/g;
           guideData.sections.forEach((section) => {
             section.content = section.content.replace(
               featureBlock,
-              (_match, feature, content) => features[feature] === true ? content : "",
+              (_match, feature, content) =>
+                features[feature] === true ? content : "",
             );
           });
         }
