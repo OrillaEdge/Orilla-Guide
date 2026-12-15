@@ -1167,7 +1167,7 @@
           <li>Click the link in your inbox to access the reset page. Set and confirm your new password.</li>
           <li>Once the reset is complete, return to the login screen and sign in with your new credentials.</li>
         </ol>
-            <div class="callout note">
+        <div class="callout note">
           <div class="cl-icon">ℹ</div>
           <div class="cl-body"><div class="cl-title">Note</div>The password reset link expires in 2 hours. If you miss the window, click 'Forgot your password?' again to request a fresh link.</div>
         </div>
@@ -1896,6 +1896,43 @@ this screen</li>
             <figcaption><span class="label">Fig 6.3</span>Release history</figcaption>
           </figure>
         </ul>
+        <h3 id="add-new-image">Add New Image to Catalog </h3>
+        <p>The section allows administrators to register new workload images or add new versions of existing images to the catalog. Once added, these images become available for selection when deploying or upgrading workloads on edge devices. </p>
+        <p>The page provides two options: <strong>New Image</strong> and <strong>New Version of an Existing Image</strong>.</p>
+        <h4 id="new-image"><span class="anchor"></span>New Image</h4>
+        <p>Select <strong>New Image</strong> to register a new workload image in the catalog. </p>
+        <ul >
+            <li><strong>Image Details</strong>: Enter the application name, short description, tags, icon path, and specify whether it is a vendor image. </li>
+            <li><strong>Version Details</strong>: Provide the version number, release date, change description, container link, and optional image file name. </li>
+            <li><strong>Ports & Specs</strong>: Specify container ports, dashboard port, image size, and storage requirements. </li>
+            <li><strong>Device Requirements</strong>: Define the supported OS, minimum RAM, environment variables, and root access requirements. </li>
+        </ul>
+        <p>Click <strong>Submit</strong> to add the image or <strong>Reset Form</strong> to clear the fields. </p>
+          <figure class="figure">
+            <img decoding="async" data-full-height="2178" data-full-width="1919" data-full-src="images/optimized/image-catalog-add-new-image.webp" src="images/optimized/image-catalog-add-new-image.preview.webp" width="1410" height="1600" alt="Add New Image" loading="lazy" />
+            <figcaption><span class="label">Fig 6.8</span>Add New Image</figcaption>
+        </figure>
+        <h4 id="new-image-version"><span class="anchor"></span>New Version of an Existing Image </h4>
+        <p>Select <strong>New Version of an Existing Image</strong> to publish an updated version of an existing catalog image. </p>
+         <ul >
+            <li><strong>Existing Image</strong>: Select the image and enable <strong>Replace if the Version Already Exists</strong> if you want to overwrite an existing version. </li>
+            <li><strong>Version Details</strong>: Enter the new version, release date, changes, container link, and optional image file name.  </li>
+            <li><strong>Ports & Specs</strong>: Specify the container ports, dashboard port, image size, and storage requirements.  </li>
+            <li><strong>Device Requirements</strong>: Define the supported OS, minimum RAM, environment variables, and root access requirements. </li>
+        </ul>
+        <p>Click <strong>Submit</strong> to publish the new version or <strong>Reset Form</strong> to clear the fields. </p>
+         <div class="callout note">
+          <div class="cl-icon">ℹ</div>
+          <div class="cl-body"><div class="cl-title">Note</div>The newly added version automatically becomes the latest version of the selected image.</div>
+        </div>
+        <figure class="figure">
+            <img decoding="async" data-full-height="1880" data-full-width="1919" data-full-src="images/optimized/image-catalog-new-image-version.webp" src="images/optimized/image-catalog-new-image-version.preview.webp" width="1600" height="1567" alt="New Image Version" loading="lazy" />
+            <figcaption><span class="label">Fig 6.9</span>New Image Version</figcaption>
+        </figure>
+    
+
+      
+
 
         <h3 id="viewing-installed-images">Viewing Installed Images</h3>
         <p>Open <strong>Installed</strong> in the Image Catalog menu to see every image currently deployed.</p>
@@ -1943,39 +1980,7 @@ this screen</li>
         <p>The <strong>Storage</strong>, <strong>Environment Variables</strong>, <strong>Resources and Devices</strong>, <strong>Health Check and Logging</strong>, and <strong>Security</strong> sections provide options to manage volume mounts, container variables, resource allocation, device access, health monitoring, logging, and security settings.</p>
         <p>Click <strong>Apply Changes</strong> to execute the changes as a tracked job.</p>
         <!-- /feature:nic -->
-        <h3 id="add-new-image">Add New Image to Catalog </h3>
-        <p>The section allows administrators to register new workload images or add new versions of existing images to the catalog. Once added, these images become available for selection when deploying or upgrading workloads on edge devices. </p>
-        <p>The page provides two options: <strong>New Image</strong> and <strong>New Version of an Existing Image</strong>.</p>
-        <h4 id="new-image"><span class="anchor"></span>New Image</h4>
-        <p>Select <strong>New Image</strong> to register a new workload image in the catalog. </p>
-        <ul >
-            <li><strong>Image Details</strong>: Enter the application name, short description, tags, icon path, and specify whether it is a vendor image. </li>
-            <li><strong>Version Details</strong>: Provide the version number, release date, change description, container link, and optional image file name. </li>
-            <li><strong>Ports & Specs</strong>: Specify container ports, dashboard port, image size, and storage requirements. </li>
-            <li><strong>Device Requirements</strong>: Define the supported OS, minimum RAM, environment variables, and root access requirements. </li>
-        </ul>
-        <p>Click <strong>Submit</strong> to add the image or <strong>Reset Form</strong> to clear the fields. </p>
-          <figure class="figure">
-            <img decoding="async" data-full-height="2178" data-full-width="1919" data-full-src="images/optimized/image-catalog-add-new-image.webp" src="images/optimized/image-catalog-add-new-image.preview.webp" width="1410" height="1600" alt="Add New Image" loading="lazy" />
-            <figcaption><span class="label">Fig 6.8</span>Add New Image</figcaption>
-        </figure>
-        <h4 id="new-image-version"><span class="anchor"></span>New Version of an Existing Image </h4>
-        <p>Select <strong>New Version of an Existing Image</strong> to publish an updated version of an existing catalog image. </p>
-         <ul >
-            <li><strong>Existing Image</strong>: Select the image and enable <strong>Replace if the Version Already Exists</strong> if you want to overwrite an existing version. </li>
-            <li><strong>Version Details</strong>: Enter the new version, release date, changes, container link, and optional image file name.  </li>
-            <li><strong>Ports & Specs</strong>: Specify the container ports, dashboard port, image size, and storage requirements.  </li>
-            <li><strong>Device Requirements</strong>: Define the supported OS, minimum RAM, environment variables, and root access requirements. </li>
-        </ul>
-        <p>Click <strong>Submit</strong> to publish the new version or <strong>Reset Form</strong> to clear the fields. </p>
-        <figure class="figure">
-            <img decoding="async" data-full-height="1880" data-full-width="1919" data-full-src="images/optimized/image-catalog-new-image-version.webp" src="images/optimized/image-catalog-new-image-version.preview.webp" width="1600" height="1567" alt="New Image Version" loading="lazy" />
-            <figcaption><span class="label">Fig 6.9</span>New Image Version</figcaption>
-        </figure>
-        <div class="callout note">
-          <div class="cl-icon">ℹ</div>
-          <div class="cl-body"><div class="cl-title">The newly added version automatically becomes the latest version of the selected image.</div>
-        </div>
+        
       `,
           },
 
